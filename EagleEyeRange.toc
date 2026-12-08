@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Eagle Eye Range
+## IconTexture: Interface\AddOns\EagleEyeRange\media\icon
+## Notes: While Eagle Eye is channeled, the world map shows the ~1,600-yard limit around you and the distance from you to the cursor (red when out of reach). /eer for options.
+## Version: @project-version@
+## Author: mazdaguy-dev
+## X-License: GPL-3.0-or-later
+## X-Website: https://github.com/mazdaguy-wow-addons/EagleEyeRange
+## X-Curse-Project-ID: 1861613
+## SavedVariables: EagleEyeRangeDB
+
+EagleEyeRange.lua
