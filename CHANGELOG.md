@@ -1,5 +1,9 @@
 # Eagle Eye Range
 
+## 1.2.1
+
+- The distance label now starts just right of the cursor. Centred there, a long red "out of Eagle Eye range" label reached back over the cursor and looked as if it were inside the ring.
+
 ## 1.2.0
 
 First public release, for WoW Forever.
